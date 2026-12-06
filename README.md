@@ -19,3 +19,4 @@
 ## その他
 
 NavigationCube: SolidCraftのビューナビゲータで使うキューブ
+TL-23aHolder: テスタのプローブを使ってない端子に固定するやつ。工研のTL-23a向け
