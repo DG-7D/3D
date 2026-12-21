@@ -18,5 +18,6 @@
 
 ## その他
 
-NavigationCube: SolidCraftのビューナビゲータで使うキューブ
-TL-23aHolder: テスタのプローブを使ってない端子に固定するやつ。工研のTL-23a向け
+- Charm: レーザ加工機とかで作れる円形のチャーム的なやつ。SolidCraftではボディ輪郭をDXF出力可
+- NavigationCube: SolidCraftのビューナビゲータで使うキューブ
+- TL-23aHolder: テスタのプローブを使ってない端子に固定するやつ。工研のTL-23a向け
